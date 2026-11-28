@@ -59,7 +59,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/pillarjs.png?size=40" width="16" height="16" /> **[pillarjs/path-to-regexp](https://github.com/pillarjs/path-to-regexp)** — Route path matcher <sub>(⭐ **8.6k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **336.5M** downloads/week)</sub>
 
 <details>
-<summary>More TypeScript contributions (30)</summary>
+<summary>More TypeScript contributions (31)</summary>
 
 - <img src="https://github.com/fastify.png?size=40" width="16" height="16" /> **[fastify/fast-uri](https://github.com/fastify/fast-uri)** — URI parser and resolver <sub>(⭐ **133** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **231.8M** downloads/week)</sub>
 - <img src="https://github.com/kpdecker.png?size=40" width="16" height="16" /> **[kpdecker/jsdiff](https://github.com/kpdecker/jsdiff)** — Text diff library <sub>(⭐ **9.2k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **202.3M** downloads/week)</sub>
@@ -90,6 +90,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/heroui-inc.png?size=40" width="16" height="16" /> **[heroui-inc/tailwind-variants](https://github.com/heroui-inc/tailwind-variants)** — Tailwind CSS variants API <sub>(⭐ **3.3k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **7.3M** downloads/week)</sub>
 - <img src="https://github.com/konvajs.png?size=40" width="16" height="16" /> **[konvajs/konva](https://github.com/konvajs/konva)** — 2D canvas library <sub>(⭐ **15k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **3.8M** downloads/week)</sub>
 - <img src="https://github.com/josdejong.png?size=40" width="16" height="16" /> **[josdejong/lossless-json](https://github.com/josdejong/lossless-json)** — Lossless JSON parser <sub>(⭐ **480** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **3M** downloads/week)</sub>
+- <img src="https://github.com/rtfpessoa.png?size=40" width="16" height="16" /> **[rtfpessoa/diff2html](https://github.com/rtfpessoa/diff2html)** — Diff to HTML renderer <sub>(⭐ **3.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **749.2k** downloads/week)</sub>
 - <img src="https://github.com/radashi-org.png?size=40" width="16" height="16" /> **[radashi-org/radashi](https://github.com/radashi-org/radashi)** — Utility library <sub>(⭐ **967** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **343.7k** downloads/week)</sub>
 
 </details>
