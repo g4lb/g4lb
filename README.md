@@ -11,10 +11,11 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
 
 <details>
-<summary>More Go contributions (34)</summary>
+<summary>More Go contributions (36)</summary>
 
 - <img src="https://github.com/gofiber.png?size=40" width="16" height="16" /> **[gofiber/fiber](https://github.com/gofiber/fiber)** — Web framework <sub>(⭐ **40.3k**)</sub>
 - <img src="https://github.com/seaweedfs.png?size=40" width="16" height="16" /> **[seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs)** — Distributed file system <sub>(⭐ **36.3k**)</sub>
+- <img src="https://github.com/fyne-io.png?size=40" width="16" height="16" /> **[fyne-io/fyne](https://github.com/fyne-io/fyne)** — Cross-platform GUI toolkit <sub>(⭐ **28.9k**)</sub>
 - <img src="https://github.com/valyala.png?size=40" width="16" height="16" /> **[valyala/fasthttp](https://github.com/valyala/fasthttp)** — High-performance HTTP <sub>(⭐ **23.5k**)</sub>
 - <img src="https://github.com/redis.png?size=40" width="16" height="16" /> **[redis/go-redis](https://github.com/redis/go-redis)** — Redis client <sub>(⭐ **22.3k**)</sub>
 - <img src="https://github.com/lionsoul2014.png?size=40" width="16" height="16" /> **[lionsoul2014/ip2region](https://github.com/lionsoul2014/ip2region)** — IP to region lookup <sub>(⭐ **20k**)</sub>
@@ -42,6 +43,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/k3s-io.png?size=40" width="16" height="16" /> **[k3s-io/kine](https://github.com/k3s-io/kine)** — etcd shim for SQL databases <sub>(⭐ **2.4k**)</sub>
 - <img src="https://github.com/gookit.png?size=40" width="16" height="16" /> **[gookit/goutil](https://github.com/gookit/goutil)** — Go utility library <sub>(⭐ **2.4k**)</sub>
 - <img src="https://github.com/gocarina.png?size=40" width="16" height="16" /> **[gocarina/gocsv](https://github.com/gocarina/gocsv)** — CSV marshaling <sub>(⭐ **2.2k**)</sub>
+- <img src="https://github.com/benhoyt.png?size=40" width="16" height="16" /> **[benhoyt/goawk](https://github.com/benhoyt/goawk)** — AWK interpreter in Go <sub>(⭐ **2.1k**)</sub>
 - <img src="https://github.com/gabriel-vasile.png?size=40" width="16" height="16" /> **[gabriel-vasile/mimetype](https://github.com/gabriel-vasile/mimetype)** — MIME type detection <sub>(⭐ **2k**)</sub>
 - <img src="https://github.com/gomarkdown.png?size=40" width="16" height="16" /> **[gomarkdown/markdown](https://github.com/gomarkdown/markdown)** — Markdown parser <sub>(⭐ **1.7k**)</sub>
 - <img src="https://github.com/dlclark.png?size=40" width="16" height="16" /> **[dlclark/regexp2](https://github.com/dlclark/regexp2)** — Regex engine <sub>(⭐ **1.2k**)</sub>
@@ -104,7 +106,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/fsspec.png?size=40" width="16" height="16" /> **[fsspec/filesystem_spec](https://github.com/fsspec/filesystem_spec)** — Filesystem interface <sub>(⭐ **1.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **141.7M** downloads/week)</sub>
 
 <details>
-<summary>More Python contributions (18)</summary>
+<summary>More Python contributions (19)</summary>
 
 - <img src="https://github.com/aio-libs.png?size=40" width="16" height="16" /> **[aio-libs/aiohappyeyeballs](https://github.com/aio-libs/aiohappyeyeballs)** — Happy Eyeballs algorithm <sub>(⭐ **47** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **121M** downloads/week)</sub>
 - <img src="https://github.com/facelessuser.png?size=40" width="16" height="16" /> **[facelessuser/soupsieve](https://github.com/facelessuser/soupsieve)** — CSS selector library <sub>(⭐ **272** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **79.6M** downloads/week)</sub>
@@ -121,6 +123,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/python-semver.png?size=40" width="16" height="16" /> **[python-semver/python-semver](https://github.com/python-semver/python-semver)** — Semantic versioning <sub>(⭐ **526** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **18.4M** downloads/week)</sub>
 - <img src="https://github.com/piskvorky.png?size=40" width="16" height="16" /> **[piskvorky/smart_open](https://github.com/piskvorky/smart_open)** — Cloud file streaming <sub>(⭐ **3.5k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **14.9M** downloads/week)</sub>
 - <img src="https://github.com/daviddrysdale.png?size=40" width="16" height="16" /> **[daviddrysdale/python-phonenumbers](https://github.com/daviddrysdale/python-phonenumbers)** — Phone number parsing <sub>(⭐ **3.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **12.5M** downloads/week)</sub>
+- <img src="https://github.com/prettytable.png?size=40" width="16" height="16" /> **[prettytable/prettytable](https://github.com/prettytable/prettytable)** — ASCII table printer <sub>(⭐ **1.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **12.1M** downloads/week)</sub>
 - <img src="https://github.com/r1chardj0n3s.png?size=40" width="16" height="16" /> **[r1chardj0n3s/parse](https://github.com/r1chardj0n3s/parse)** — String parser <sub>(⭐ **1.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **3.9M** downloads/week)</sub>
 - <img src="https://github.com/vutran1710.png?size=40" width="16" height="16" /> **[vutran1710/PyrateLimiter](https://github.com/vutran1710/PyrateLimiter)** — Rate limiter <sub>(⭐ **533** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **2.9M** downloads/week)</sub>
 - <img src="https://github.com/hgrecco.png?size=40" width="16" height="16" /> **[hgrecco/pint](https://github.com/hgrecco/pint)** — Physical units <sub>(⭐ **2.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **2.2M** downloads/week)</sub>
