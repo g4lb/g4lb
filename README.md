@@ -11,7 +11,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
 
 <details>
-<summary>More Go contributions (37)</summary>
+<summary>More Go contributions (38)</summary>
 
 - <img src="https://github.com/gofiber.png?size=40" width="16" height="16" /> **[gofiber/fiber](https://github.com/gofiber/fiber)** — Web framework <sub>(⭐ **40.3k**)</sub>
 - <img src="https://github.com/seaweedfs.png?size=40" width="16" height="16" /> **[seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs)** — Distributed file system <sub>(⭐ **36.3k**)</sub>
@@ -29,6 +29,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/wader.png?size=40" width="16" height="16" /> **[wader/fq](https://github.com/wader/fq)** — Binary format tool <sub>(⭐ **10.6k**)</sub>
 - <img src="https://github.com/johnkerl.png?size=40" width="16" height="16" /> **[johnkerl/miller](https://github.com/johnkerl/miller)** — CSV & JSON tool <sub>(⭐ **10.1k**)</sub>
 - <img src="https://github.com/go-co-op.png?size=40" width="16" height="16" /> **[go-co-op/gocron](https://github.com/go-co-op/gocron)** — Job scheduler <sub>(⭐ **7.2k**)</sub>
+- <img src="https://github.com/caarlos0.png?size=40" width="16" height="16" /> **[caarlos0/env](https://github.com/caarlos0/env)** — Env vars to structs <sub>(⭐ **6.4k**)</sub>
 - <img src="https://github.com/anacrolix.png?size=40" width="16" height="16" /> **[anacrolix/torrent](https://github.com/anacrolix/torrent)** — BitTorrent library <sub>(⭐ **6.1k**)</sub>
 - <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/client_golang](https://github.com/prometheus/client_golang)** — Prometheus client <sub>(⭐ **6k**)</sub>
 - <img src="https://github.com/klauspost.png?size=40" width="16" height="16" /> **[klauspost/compress](https://github.com/klauspost/compress)** — Compression library <sub>(⭐ **5.7k**)</sub>
