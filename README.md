@@ -11,8 +11,9 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
 
 <details>
-<summary>More Go contributions (38)</summary>
+<summary>More Go contributions (39)</summary>
 
+- <img src="https://github.com/ethereum.png?size=40" width="16" height="16" /> **[ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)** — Ethereum client <sub>(⭐ **51.5k**)</sub>
 - <img src="https://github.com/gofiber.png?size=40" width="16" height="16" /> **[gofiber/fiber](https://github.com/gofiber/fiber)** — Web framework <sub>(⭐ **40.3k**)</sub>
 - <img src="https://github.com/seaweedfs.png?size=40" width="16" height="16" /> **[seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs)** — Distributed file system <sub>(⭐ **36.3k**)</sub>
 - <img src="https://github.com/fyne-io.png?size=40" width="16" height="16" /> **[fyne-io/fyne](https://github.com/fyne-io/fyne)** — Cross-platform GUI toolkit <sub>(⭐ **28.9k**)</sub>
