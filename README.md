@@ -11,10 +11,11 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
 
 <details>
-<summary>More Go contributions (46)</summary>
+<summary>More Go contributions (47)</summary>
 
 - <img src="https://github.com/ethereum.png?size=40" width="16" height="16" /> **[ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)** — Ethereum client <sub>(⭐ **51.5k**)</sub>
 - <img src="https://github.com/gofiber.png?size=40" width="16" height="16" /> **[gofiber/fiber](https://github.com/gofiber/fiber)** — Web framework <sub>(⭐ **40.3k**)</sub>
+- <img src="https://github.com/restic.png?size=40" width="16" height="16" /> **[restic/restic](https://github.com/restic/restic)** — Backup program <sub>(⭐ **37.6k**)</sub>
 - <img src="https://github.com/seaweedfs.png?size=40" width="16" height="16" /> **[seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs)** — Distributed file system <sub>(⭐ **36.3k**)</sub>
 - <img src="https://github.com/fyne-io.png?size=40" width="16" height="16" /> **[fyne-io/fyne](https://github.com/fyne-io/fyne)** — Cross-platform GUI toolkit <sub>(⭐ **28.9k**)</sub>
 - <img src="https://github.com/valyala.png?size=40" width="16" height="16" /> **[valyala/fasthttp](https://github.com/valyala/fasthttp)** — High-performance HTTP <sub>(⭐ **23.5k**)</sub>
@@ -71,7 +72,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/pillarjs.png?size=40" width="16" height="16" /> **[pillarjs/path-to-regexp](https://github.com/pillarjs/path-to-regexp)** — Route path matcher <sub>(⭐ **8.6k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **336.5M** downloads/week)</sub>
 
 <details>
-<summary>More TypeScript contributions (35)</summary>
+<summary>More TypeScript contributions (36)</summary>
 
 - <img src="https://github.com/ljharb.png?size=40" width="16" height="16" /> **[ljharb/qs](https://github.com/ljharb/qs)** — Query string parser <sub>(⭐ **9k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **259.3M** downloads/week)</sub>
 - <img src="https://github.com/fastify.png?size=40" width="16" height="16" /> **[fastify/fast-uri](https://github.com/fastify/fast-uri)** — URI parser and resolver <sub>(⭐ **133** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **231.8M** downloads/week)</sub>
@@ -98,6 +99,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/mapbox.png?size=40" width="16" height="16" /> **[mapbox/pixelmatch](https://github.com/mapbox/pixelmatch)** — Image comparison <sub>(⭐ **7k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **16.7M** downloads/week)</sub>
 - <img src="https://github.com/ignlg.png?size=40" width="16" height="16" /> **[ignlg/heap-js](https://github.com/ignlg/heap-js)** — Binary heap and priority queue <sub>(⭐ **167** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **15.3M** downloads/week)</sub>
 - <img src="https://github.com/Hexagon.png?size=40" width="16" height="16" /> **[Hexagon/croner](https://github.com/Hexagon/croner)** — Cron scheduler <sub>(⭐ **2.6k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **15M** downloads/week)</sub>
+- <img src="https://github.com/taoqf.png?size=40" width="16" height="16" /> **[taoqf/node-html-parser](https://github.com/taoqf/node-html-parser)** — Fast HTML parser <sub>(⭐ **1.2k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **14.7M** downloads/week)</sub>
 - <img src="https://github.com/meriyah.png?size=40" width="16" height="16" /> **[meriyah/meriyah](https://github.com/meriyah/meriyah)** — JavaScript parser <sub>(⭐ **1.2k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **12.9M** downloads/week)</sub>
 - <img src="https://github.com/dolanmiu.png?size=40" width="16" height="16" /> **[dolanmiu/docx](https://github.com/dolanmiu/docx)** — Word document generator <sub>(⭐ **6k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **12.2M** downloads/week)</sub>
 - <img src="https://github.com/dagrejs.png?size=40" width="16" height="16" /> **[dagrejs/dagre](https://github.com/dagrejs/dagre)** — Directed graph layout <sub>(⭐ **5.9k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **9.5M** downloads/week)</sub>
