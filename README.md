@@ -11,7 +11,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
 
 <details>
-<summary>More Go contributions (48)</summary>
+<summary>More Go contributions (49)</summary>
 
 - <img src="https://github.com/ethereum.png?size=40" width="16" height="16" /> **[ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)** — Ethereum client <sub>(⭐ **51.5k**)</sub>
 - <img src="https://github.com/gofiber.png?size=40" width="16" height="16" /> **[gofiber/fiber](https://github.com/gofiber/fiber)** — Web framework <sub>(⭐ **40.3k**)</sub>
@@ -46,6 +46,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/uptrace.png?size=40" width="16" height="16" /> **[uptrace/bun](https://github.com/uptrace/bun)** — SQL-first ORM <sub>(⭐ **5k**)</sub>
 - <img src="https://github.com/olekukonko.png?size=40" width="16" height="16" /> **[olekukonko/tablewriter](https://github.com/olekukonko/tablewriter)** — ASCII table writer <sub>(⭐ **4.8k**)</sub>
 - <img src="https://github.com/itchyny.png?size=40" width="16" height="16" /> **[itchyny/gojq](https://github.com/itchyny/gojq)** — jq in pure Go <sub>(⭐ **3.8k**)</sub>
+- <img src="https://github.com/getkin.png?size=40" width="16" height="16" /> **[getkin/kin-openapi](https://github.com/getkin/kin-openapi)** — OpenAPI toolkit <sub>(⭐ **3.3k**)</sub>
 - <img src="https://github.com/twmb.png?size=40" width="16" height="16" /> **[twmb/franz-go](https://github.com/twmb/franz-go)** — Kafka client <sub>(⭐ **3.2k**)</sub>
 - <img src="https://github.com/redis.png?size=40" width="16" height="16" /> **[redis/rueidis](https://github.com/redis/rueidis)** — Redis client <sub>(⭐ **3k**)</sub>
 - <img src="https://github.com/k3s-io.png?size=40" width="16" height="16" /> **[k3s-io/kine](https://github.com/k3s-io/kine)** — etcd shim for SQL databases <sub>(⭐ **2.4k**)</sub>
