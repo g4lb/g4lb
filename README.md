@@ -75,8 +75,9 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/websockets.png?size=40" width="16" height="16" /> **[websockets/ws](https://github.com/websockets/ws)** — WebSocket client and server <sub>(⭐ **22.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **408.4M** downloads/week)</sub>
 
 <details>
-<summary>More TypeScript contributions (45)</summary>
+<summary>More TypeScript contributions (46)</summary>
 
+- <img src="https://github.com/browserslist.png?size=40" width="16" height="16" /> **[browserslist/browserslist](https://github.com/browserslist/browserslist)** — Target browsers for front-end tools <sub>(⭐ **13.6k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **295.4M** downloads/week)</sub>
 - <img src="https://github.com/foliojs.png?size=40" width="16" height="16" /> **[foliojs/pdfkit](https://github.com/foliojs/pdfkit)** — PDF generator <sub>(⭐ **10.7k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **21.2M** downloads/week)</sub>
 - <img src="https://github.com/benjamn.png?size=40" width="16" height="16" /> **[benjamn/recast](https://github.com/benjamn/recast)** — JavaScript syntax tree printer <sub>(⭐ **5.3k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **66.1M** downloads/week)</sub>
 - <img src="https://github.com/pillarjs.png?size=40" width="16" height="16" /> **[pillarjs/path-to-regexp](https://github.com/pillarjs/path-to-regexp)** — Route path matcher <sub>(⭐ **8.6k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **336.5M** downloads/week)</sub>
