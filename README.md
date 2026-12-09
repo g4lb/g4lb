@@ -11,8 +11,9 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/usememos.png?size=40" width="16" height="16" /> **[usememos/memos](https://github.com/usememos/memos)** — Self-hosted note service <sub>(⭐ **64.7k**)</sub>
 
 <details>
-<summary>More Go contributions (52)</summary>
+<summary>More Go contributions (53)</summary>
 
+- <img src="https://github.com/go-git.png?size=40" width="16" height="16" /> **[go-git/go-git](https://github.com/go-git/go-git)** — Git in pure Go <sub>(⭐ **7.9k**)</sub>
 - <img src="https://github.com/projectdiscovery.png?size=40" width="16" height="16" /> **[projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)** — Vulnerability scanner with YAML templates <sub>(⭐ **33.7k**)</sub>
 - <img src="https://github.com/TomWright.png?size=40" width="16" height="16" /> **[TomWright/dasel](https://github.com/TomWright/dasel)** — Query and change JSON, YAML, TOML and XML <sub>(⭐ **8.2k**)</sub>
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
