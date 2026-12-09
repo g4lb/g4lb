@@ -74,7 +74,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/websockets.png?size=40" width="16" height="16" /> **[websockets/ws](https://github.com/websockets/ws)** — WebSocket client and server <sub>(⭐ **22.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **408.4M** downloads/week)</sub>
 
 <details>
-<summary>More TypeScript contributions (44)</summary>
+<summary>More TypeScript contributions (45)</summary>
 
 - <img src="https://github.com/foliojs.png?size=40" width="16" height="16" /> **[foliojs/pdfkit](https://github.com/foliojs/pdfkit)** — PDF generator <sub>(⭐ **10.7k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **21.2M** downloads/week)</sub>
 - <img src="https://github.com/benjamn.png?size=40" width="16" height="16" /> **[benjamn/recast](https://github.com/benjamn/recast)** — JavaScript syntax tree printer <sub>(⭐ **5.3k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **66.1M** downloads/week)</sub>
@@ -120,6 +120,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/josdejong.png?size=40" width="16" height="16" /> **[josdejong/lossless-json](https://github.com/josdejong/lossless-json)** — Lossless JSON parser <sub>(⭐ **480** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **3M** downloads/week)</sub>
 - <img src="https://github.com/rtfpessoa.png?size=40" width="16" height="16" /> **[rtfpessoa/diff2html](https://github.com/rtfpessoa/diff2html)** — Diff to HTML renderer <sub>(⭐ **3.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **749.2k** downloads/week)</sub>
 - <img src="https://github.com/radashi-org.png?size=40" width="16" height="16" /> **[radashi-org/radashi](https://github.com/radashi-org/radashi)** — Utility library <sub>(⭐ **967** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **343.7k** downloads/week)</sub>
+- <img src="https://github.com/rvagg.png?size=40" width="16" height="16" /> **[rvagg/bl](https://github.com/rvagg/bl)** — Buffer list for streams <sub>(⭐ **444** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **132.6M** downloads/week)</sub>
 
 </details>
 
