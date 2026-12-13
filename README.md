@@ -150,7 +150,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/fsspec.png?size=40" width="16" height="16" /> **[fsspec/filesystem_spec](https://github.com/fsspec/filesystem_spec)** — Filesystem interface <sub>(⭐ **1.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **141.7M** downloads/week)</sub>
 
 <details>
-<summary>More Python contributions (28)</summary>
+<summary>More Python contributions (29)</summary>
 
 - <img src="https://github.com/aio-libs.png?size=40" width="16" height="16" /> **[aio-libs/aiohappyeyeballs](https://github.com/aio-libs/aiohappyeyeballs)** — Happy Eyeballs algorithm <sub>(⭐ **47** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **121M** downloads/week)</sub>
 - <img src="https://github.com/facelessuser.png?size=40" width="16" height="16" /> **[facelessuser/soupsieve](https://github.com/facelessuser/soupsieve)** — CSS selector library <sub>(⭐ **272** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **79.6M** downloads/week)</sub>
@@ -179,6 +179,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/locustio.png?size=40" width="16" height="16" /> **[locustio/locust](https://github.com/locustio/locust)** — Load testing tool <sub>(⭐ **28.3k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **2.5M** downloads/week)</sub>
 - <img src="https://github.com/hgrecco.png?size=40" width="16" height="16" /> **[hgrecco/pint](https://github.com/hgrecco/pint)** — Physical units <sub>(⭐ **2.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **2.2M** downloads/week)</sub>
 - <img src="https://github.com/miyuchina.png?size=40" width="16" height="16" /> **[miyuchina/mistletoe](https://github.com/miyuchina/mistletoe)** — Markdown parser <sub>(⭐ **1.1k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **594K** downloads/week)</sub>
+- <img src="https://github.com/D4Vinci.png?size=40" width="16" height="16" /> **[D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)** — Web scraping library <sub>(⭐ **109.3k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **424.6K** downloads/week)</sub>
 - <img src="https://github.com/danyuchn.png?size=40" width="16" height="16" /> **[danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill)** — Simplified Technical English skill (Hebrew port) <sub>(⭐ **7k**)</sub>
 
 </details>
