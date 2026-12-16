@@ -11,7 +11,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Monitoring system <sub>(⭐ **67.6k**)</sub>
 
 <details>
-<summary>More Go contributions (62)</summary>
+<summary>More Go contributions (63)</summary>
 
 - <img src="https://github.com/usememos.png?size=40" width="16" height="16" /> **[usememos/memos](https://github.com/usememos/memos)** — Self-hosted note service <sub>(⭐ **64.7k**)</sub>
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
@@ -20,6 +20,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/restic.png?size=40" width="16" height="16" /> **[restic/restic](https://github.com/restic/restic)** — Backup program <sub>(⭐ **37.6k**)</sub>
 - <img src="https://github.com/seaweedfs.png?size=40" width="16" height="16" /> **[seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs)** — Distributed file system <sub>(⭐ **36.3k**)</sub>
 - <img src="https://github.com/projectdiscovery.png?size=40" width="16" height="16" /> **[projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)** — Vulnerability scanner with YAML templates <sub>(⭐ **33.7k**)</sub>
+- <img src="https://github.com/zeromicro.png?size=40" width="16" height="16" /> **[zeromicro/go-zero](https://github.com/zeromicro/go-zero)** — Microservice framework <sub>(⭐ **33.5k**)</sub>
 - <img src="https://github.com/labstack.png?size=40" width="16" height="16" /> **[labstack/echo](https://github.com/labstack/echo)** — Web framework <sub>(⭐ **33k**)</sub>
 - <img src="https://github.com/fyne-io.png?size=40" width="16" height="16" /> **[fyne-io/fyne](https://github.com/fyne-io/fyne)** — Cross-platform GUI toolkit <sub>(⭐ **28.9k**)</sub>
 - <img src="https://github.com/urfave.png?size=40" width="16" height="16" /> **[urfave/cli](https://github.com/urfave/cli)** — Command-line app framework <sub>(⭐ **24.3k**)</sub>
