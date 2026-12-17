@@ -11,7 +11,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Monitoring system <sub>(⭐ **67.6k**)</sub>
 
 <details>
-<summary>More Go contributions (64)</summary>
+<summary>More Go contributions (65)</summary>
 
 - <img src="https://github.com/usememos.png?size=40" width="16" height="16" /> **[usememos/memos](https://github.com/usememos/memos)** — Self-hosted note service <sub>(⭐ **64.7k**)</sub>
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
@@ -35,6 +35,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/juicedata.png?size=40" width="16" height="16" /> **[juicedata/juicefs](https://github.com/juicedata/juicefs)** — Distributed POSIX file system <sub>(⭐ **14.8k**)</sub>
 - <img src="https://github.com/jackc.png?size=40" width="16" height="16" /> **[jackc/pgx](https://github.com/jackc/pgx)** — PostgreSQL driver <sub>(⭐ **14.5k**)</sub>
 - <img src="https://github.com/gogf.png?size=40" width="16" height="16" /> **[gogf/gf](https://github.com/gogf/gf)** — Application framework <sub>(⭐ **13.3k**)</sub>
+- <img src="https://github.com/charmbracelet.png?size=40" width="16" height="16" /> **[charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss)** — Terminal layout and styles <sub>(⭐ **12.2k**)</sub>
 - <img src="https://github.com/kubescape.png?size=40" width="16" height="16" /> **[kubescape/kubescape](https://github.com/kubescape/kubescape)** — Kubernetes security scanner <sub>(⭐ **12k**)</sub>
 - <img src="https://github.com/shirou.png?size=40" width="16" height="16" /> **[shirou/gopsutil](https://github.com/shirou/gopsutil)** — System and process metrics <sub>(⭐ **11.9k**)</sub>
 - <img src="https://github.com/bufbuild.png?size=40" width="16" height="16" /> **[bufbuild/buf](https://github.com/bufbuild/buf)** — Protobuf toolchain <sub>(⭐ **11.5k**)</sub>
