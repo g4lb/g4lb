@@ -84,14 +84,15 @@ I also contribute to the open-source projects behind them.
 
 ## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="24" height="24" /> TypeScript
 
+- <img src="https://github.com/isaacs.png?size=40" width="16" height="16" /> **[isaacs/minimatch](https://github.com/isaacs/minimatch)** — Glob matcher <sub>(⭐ **3.5k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **1.08B** downloads/week)</sub>
 - <img src="https://github.com/juliangruber.png?size=40" width="16" height="16" /> **[juliangruber/brace-expansion](https://github.com/juliangruber/brace-expansion)** — Brace expansion for globs <sub>(⭐ **250** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **900.8M** downloads/week)</sub>
 - <img src="https://github.com/juliangruber.png?size=40" width="16" height="16" /> **[juliangruber/balanced-match](https://github.com/juliangruber/balanced-match)** — Balanced bracket matcher <sub>(⭐ **135** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **628.8M** downloads/week)</sub>
 - <img src="https://github.com/kaelzhang.png?size=40" width="16" height="16" /> **[kaelzhang/node-ignore](https://github.com/kaelzhang/node-ignore)** — .gitignore rules matcher <sub>(⭐ **508** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **454.6M** downloads/week)</sub>
-- <img src="https://github.com/made-in-common.png?size=40" width="16" height="16" /> **[made-in-common/magic-string](https://github.com/made-in-common/magic-string)** — String edits with source maps <sub>(⭐ **2.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **429.7M** downloads/week)</sub>
 
 <details>
-<summary>More TypeScript contributions (57)</summary>
+<summary>More TypeScript contributions (58)</summary>
 
+- <img src="https://github.com/made-in-common.png?size=40" width="16" height="16" /> **[made-in-common/magic-string](https://github.com/made-in-common/magic-string)** — String edits with source maps <sub>(⭐ **2.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **429.7M** downloads/week)</sub>
 - <img src="https://github.com/postcss.png?size=40" width="16" height="16" /> **[postcss/postcss](https://github.com/postcss/postcss)** — CSS transformation tool <sub>(⭐ **29k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **420.9M** downloads/week)</sub>
 - <img src="https://github.com/websockets.png?size=40" width="16" height="16" /> **[websockets/ws](https://github.com/websockets/ws)** — WebSocket client and server <sub>(⭐ **22.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **408.4M** downloads/week)</sub>
 - <img src="https://github.com/pillarjs.png?size=40" width="16" height="16" /> **[pillarjs/path-to-regexp](https://github.com/pillarjs/path-to-regexp)** — Route path matcher <sub>(⭐ **8.6k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **336.5M** downloads/week)</sub>
