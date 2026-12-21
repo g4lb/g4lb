@@ -11,7 +11,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Monitoring system <sub>(⭐ **67.6k**)</sub>
 
 <details>
-<summary>More Go contributions (65)</summary>
+<summary>More Go contributions (66)</summary>
 
 - <img src="https://github.com/usememos.png?size=40" width="16" height="16" /> **[usememos/memos](https://github.com/usememos/memos)** — Self-hosted note service <sub>(⭐ **64.7k**)</sub>
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
@@ -22,6 +22,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/projectdiscovery.png?size=40" width="16" height="16" /> **[projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)** — Vulnerability scanner with YAML templates <sub>(⭐ **33.7k**)</sub>
 - <img src="https://github.com/zeromicro.png?size=40" width="16" height="16" /> **[zeromicro/go-zero](https://github.com/zeromicro/go-zero)** — Microservice framework <sub>(⭐ **33.5k**)</sub>
 - <img src="https://github.com/labstack.png?size=40" width="16" height="16" /> **[labstack/echo](https://github.com/labstack/echo)** — Web framework <sub>(⭐ **33k**)</sub>
+- <img src="https://github.com/trufflesecurity.png?size=40" width="16" height="16" /> **[trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog)** — Secret scanner for leaked credentials <sub>(⭐ **30.3k**)</sub>
 - <img src="https://github.com/fyne-io.png?size=40" width="16" height="16" /> **[fyne-io/fyne](https://github.com/fyne-io/fyne)** — Cross-platform GUI toolkit <sub>(⭐ **28.9k**)</sub>
 - <img src="https://github.com/urfave.png?size=40" width="16" height="16" /> **[urfave/cli](https://github.com/urfave/cli)** — Command-line app framework <sub>(⭐ **24.3k**)</sub>
 - <img src="https://github.com/valyala.png?size=40" width="16" height="16" /> **[valyala/fasthttp](https://github.com/valyala/fasthttp)** — High-performance HTTP <sub>(⭐ **23.5k**)</sub>
