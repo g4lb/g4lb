@@ -165,10 +165,11 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/python-poetry.png?size=40" width="16" height="16" /> **[python-poetry/tomlkit](https://github.com/python-poetry/tomlkit)** — TOML parser that keeps style <sub>(⭐ **871** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **143.6M** downloads/week)</sub>
 
 <details>
-<summary>More Python contributions (35)</summary>
+<summary>More Python contributions (36)</summary>
 
 - <img src="https://github.com/fsspec.png?size=40" width="16" height="16" /> **[fsspec/filesystem_spec](https://github.com/fsspec/filesystem_spec)** — Filesystem interface <sub>(⭐ **1.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **141.7M** downloads/week)</sub>
 - <img src="https://github.com/aio-libs.png?size=40" width="16" height="16" /> **[aio-libs/aiohappyeyeballs](https://github.com/aio-libs/aiohappyeyeballs)** — Happy Eyeballs algorithm <sub>(⭐ **47** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **121M** downloads/week)</sub>
+- <img src="https://github.com/rr-.png?size=40" width="16" height="16" /> **[rr-/docstring_parser](https://github.com/rr-/docstring_parser)** — Docstring parser <sub>(⭐ **274** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **89.6M** downloads/week)</sub>
 - <img src="https://github.com/facelessuser.png?size=40" width="16" height="16" /> **[facelessuser/soupsieve](https://github.com/facelessuser/soupsieve)** — CSS selector library <sub>(⭐ **272** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **79.6M** downloads/week)</sub>
 - <img src="https://github.com/rthalley.png?size=40" width="16" height="16" /> **[rthalley/dnspython](https://github.com/rthalley/dnspython)** — DNS toolkit <sub>(⭐ **2.7k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **72.2M** downloads/week)</sub>
 - <img src="https://github.com/tkem.png?size=40" width="16" height="16" /> **[tkem/cachetools](https://github.com/tkem/cachetools)** — Memoizing caches <sub>(⭐ **2.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **72.2M** downloads/week)</sub>
