@@ -11,7 +11,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Monitoring system <sub>(⭐ **67.6k**)</sub>
 
 <details>
-<summary>More Go contributions (66)</summary>
+<summary>More Go contributions (67)</summary>
 
 - <img src="https://github.com/usememos.png?size=40" width="16" height="16" /> **[usememos/memos](https://github.com/usememos/memos)** — Self-hosted note service <sub>(⭐ **64.7k**)</sub>
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
@@ -68,6 +68,7 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/benhoyt.png?size=40" width="16" height="16" /> **[benhoyt/goawk](https://github.com/benhoyt/goawk)** — AWK interpreter in Go <sub>(⭐ **2.1k**)</sub>
 - <img src="https://github.com/gabriel-vasile.png?size=40" width="16" height="16" /> **[gabriel-vasile/mimetype](https://github.com/gabriel-vasile/mimetype)** — MIME type detection <sub>(⭐ **2k**)</sub>
 - <img src="https://github.com/gomarkdown.png?size=40" width="16" height="16" /> **[gomarkdown/markdown](https://github.com/gomarkdown/markdown)** — Markdown parser <sub>(⭐ **1.7k**)</sub>
+- <img src="https://github.com/gookit.png?size=40" width="16" height="16" /> **[gookit/color](https://github.com/gookit/color)** — Terminal colors <sub>(⭐ **1.6k**)</sub>
 - <img src="https://github.com/wneessen.png?size=40" width="16" height="16" /> **[wneessen/go-mail](https://github.com/wneessen/go-mail)** — Email library <sub>(⭐ **1.5k**)</sub>
 - <img src="https://github.com/dlclark.png?size=40" width="16" height="16" /> **[dlclark/regexp2](https://github.com/dlclark/regexp2)** — Regex engine <sub>(⭐ **1.2k**)</sub>
 - <img src="https://github.com/gookit.png?size=40" width="16" height="16" /> **[gookit/validate](https://github.com/gookit/validate)** — Data validation <sub>(⭐ **1.2k**)</sub>
