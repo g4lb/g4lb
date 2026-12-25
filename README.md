@@ -1,7 +1,5 @@
 <img src="g4lb.gif" alt="G4LB" width="200" align="right" />
 
-**300+ merged pull requests in 240+ open-source libraries.** Most are performance fixes, with a benchmark in the pull request.
-
 I build things in Go, TypeScript, Python and Rust. I write about each fix on [Medium](https://medium.com/@ga1) and [daily.dev](https://app.daily.dev/g4lb).
 
 ### Best results
