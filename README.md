@@ -1,7 +1,18 @@
 <img src="g4lb.gif" alt="G4LB" width="200" align="right" />
 
-I build things in Go, TypeScript & Python.  
-I also contribute to the open-source projects behind them.
+**300+ merged pull requests in 240+ open-source libraries.** Most are performance fixes, with a benchmark in the pull request.
+
+I build things in Go, TypeScript, Python and Rust. I write about each fix on [Medium](https://medium.com/@ga1) and [daily.dev](https://app.daily.dev/g4lb).
+
+### Best results
+
+- **[isaacs/node-lru-cache](https://github.com/isaacs/node-lru-cache/pull/445)** — up to 97% less run time to create a cache
+- **[AngleSharp/AngleSharp](https://github.com/AngleSharp/AngleSharp/pull/1476)** — up to 97% less run time to parse HTML with many meta elements
+- **[qax-os/excelize](https://github.com/qax-os/excelize/pull/2588)** — up to 87% less run time to format a date
+- **[smallvec/smallvec](https://github.com/smallvec/smallvec/pull/981)** — up to 84% less run time to collect from an iterator
+- **[trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog/pull/5608)** — up to 78% less run time to decode escaped unicode
+
+🛡️ **18 published security advisories**, for example in [MQTT.js](https://github.com/mqttjs/MQTT.js/security/advisories/GHSA-6449-rfpg-vr59), [isomorphic-git](https://github.com/isomorphic-git/isomorphic-git/security/advisories/GHSA-c5q5-fg8m-fvvm) and [graphql-go](https://github.com/graph-gophers/graphql-go/security/advisories/GHSA-jgwh-hqm4-4r9v).
 
 ## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" alt="Go" width="24" height="24" /> Go
 
@@ -209,3 +220,58 @@ I also contribute to the open-source projects behind them.
 - <img src="https://github.com/danyuchn.png?size=40" width="16" height="16" /> **[danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill)** — Simplified Technical English skill (Hebrew port) <sub>(⭐ **7k**)</sub>
 
 </details>
+
+## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" alt="Rust" width="24" height="24" /> Rust
+
+- <img src="https://github.com/sharkdp.png?size=40" width="16" height="16" /> **[sharkdp/bat](https://github.com/sharkdp/bat)** — cat clone with syntax highlighting <sub>(⭐ **61.9k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **73k** downloads/week)</sub>
+- <img src="https://github.com/qdrant.png?size=40" width="16" height="16" /> **[qdrant/qdrant](https://github.com/qdrant/qdrant)** — Vector database <sub>(⭐ **36.2k**)</sub>
+- <img src="https://github.com/actix.png?size=40" width="16" height="16" /> **[actix/actix-web](https://github.com/actix/actix-web)** — Web framework <sub>(⭐ **25.1k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **1.1M** downloads/week)</sub>
+- <img src="https://github.com/oxc-project.png?size=40" width="16" height="16" /> **[oxc-project/oxc](https://github.com/oxc-project/oxc)** — JavaScript parser, linter and minifier <sub>(⭐ **24k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **223.4k** downloads/week)</sub>
+
+<details>
+<summary>More Rust contributions (34)</summary>
+
+- <img src="https://github.com/transact-rs.png?size=40" width="16" height="16" /> **[transact-rs/sqlx](https://github.com/transact-rs/sqlx)** — Async SQL toolkit <sub>(⭐ **17.9k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **6.9M** downloads/week)</sub>
+- <img src="https://github.com/clap-rs.png?size=40" width="16" height="16" /> **[clap-rs/clap](https://github.com/clap-rs/clap)** — Command-line argument parser <sub>(⭐ **17.1k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **29.9M** downloads/week)</sub>
+- <img src="https://github.com/rolldown.png?size=40" width="16" height="16" /> **[rolldown/rolldown](https://github.com/rolldown/rolldown)** — JavaScript bundler <sub>(⭐ **14.2k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **221.3M** downloads/week)</sub>
+- <img src="https://github.com/GitoxideLabs.png?size=40" width="16" height="16" /> **[GitoxideLabs/gitoxide](https://github.com/GitoxideLabs/gitoxide)** — Git in pure Rust <sub>(⭐ **12.3k**)</sub>
+- <img src="https://github.com/lance-format.png?size=40" width="16" height="16" /> **[lance-format/lance](https://github.com/lance-format/lance)** — Columnar data format for AI <sub>(⭐ **7.5k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **232.3k** downloads/week)</sub>
+- <img src="https://github.com/GreptimeTeam.png?size=40" width="16" height="16" /> **[GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb)** — Time-series database <sub>(⭐ **6.9k**)</sub>
+- <img src="https://github.com/rhaiscript.png?size=40" width="16" height="16" /> **[rhaiscript/rhai](https://github.com/rhaiscript/rhai)** — Embedded scripting language <sub>(⭐ **5.9k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **510.9k** downloads/week)</sub>
+- <img src="https://github.com/pest-parser.png?size=40" width="16" height="16" /> **[pest-parser/pest](https://github.com/pest-parser/pest)** — Parser generator <sub>(⭐ **5.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **8.3M** downloads/week)</sub>
+- <img src="https://github.com/Keats.png?size=40" width="16" height="16" /> **[Keats/tera](https://github.com/Keats/tera)** — Template engine <sub>(⭐ **4.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **582k** downloads/week)</sub>
+- <img src="https://github.com/redis-rs.png?size=40" width="16" height="16" /> **[redis-rs/redis-rs](https://github.com/redis-rs/redis-rs)** — Redis client <sub>(⭐ **4.3k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **3.7M** downloads/week)</sub>
+- <img src="https://github.com/ron-rs.png?size=40" width="16" height="16" /> **[ron-rs/ron](https://github.com/ron-rs/ron)** — Rusty Object Notation <sub>(⭐ **4.1k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **2.2M** downloads/week)</sub>
+- <img src="https://github.com/RedisJSON.png?size=40" width="16" height="16" /> **[RedisJSON/RedisJSON](https://github.com/RedisJSON/RedisJSON)** — JSON data type for Redis <sub>(⭐ **3.9k**)</sub>
+- <img src="https://github.com/apache.png?size=40" width="16" height="16" /> **[apache/arrow-rs](https://github.com/apache/arrow-rs)** — Apache Arrow for Rust <sub>(⭐ **3.7k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **2.8M** downloads/week)</sub>
+- <img src="https://github.com/vortex-data.png?size=40" width="16" height="16" /> **[vortex-data/vortex](https://github.com/vortex-data/vortex)** — Columnar file format <sub>(⭐ **3.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **86.8k** downloads/week)</sub>
+- <img src="https://github.com/BurntSushi.png?size=40" width="16" height="16" /> **[BurntSushi/jiff](https://github.com/BurntSushi/jiff)** — Date and time library <sub>(⭐ **3.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **23.1M** downloads/week)</sub>
+- <img src="https://github.com/rust-itertools.png?size=40" width="16" height="16" /> **[rust-itertools/itertools](https://github.com/rust-itertools/itertools)** — Extra iterator adaptors <sub>(⭐ **3.2k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **50.5M** downloads/week)</sub>
+- <img src="https://github.com/tafia.png?size=40" width="16" height="16" /> **[tafia/calamine](https://github.com/tafia/calamine)** — Excel and ODS reader <sub>(⭐ **2.5k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **1.3M** downloads/week)</sub>
+- <img src="https://github.com/J-F-Liu.png?size=40" width="16" height="16" /> **[J-F-Liu/lopdf](https://github.com/J-F-Liu/lopdf)** — PDF library <sub>(⭐ **2.3k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **3.1M** downloads/week)</sub>
+- <img src="https://github.com/smallvec.png?size=40" width="16" height="16" /> **[smallvec/smallvec](https://github.com/smallvec/smallvec)** — Small vectors stored inline <sub>(⭐ **1.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **48.9M** downloads/week)</sub>
+- <img src="https://github.com/hyperium.png?size=40" width="16" height="16" /> **[hyperium/http](https://github.com/hyperium/http)** — HTTP types <sub>(⭐ **1.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **40M** downloads/week)</sub>
+- <img src="https://github.com/tkaitchuck.png?size=40" width="16" height="16" /> **[tkaitchuck/aHash](https://github.com/tkaitchuck/aHash)** — Fast hash function <sub>(⭐ **1.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **22.2M** downloads/week)</sub>
+- <img src="https://github.com/paupino.png?size=40" width="16" height="16" /> **[paupino/rust-decimal](https://github.com/paupino/rust-decimal)** — Decimal number type <sub>(⭐ **1.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **4.6M** downloads/week)</sub>
+- <img src="https://github.com/uuid-rs.png?size=40" width="16" height="16" /> **[uuid-rs/uuid](https://github.com/uuid-rs/uuid)** — UUID library <sub>(⭐ **1.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **31.2M** downloads/week)</sub>
+- <img src="https://github.com/gimli-rs.png?size=40" width="16" height="16" /> **[gimli-rs/gimli](https://github.com/gimli-rs/gimli)** — DWARF debug info parser <sub>(⭐ **1k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **12M** downloads/week)</sub>
+- <img src="https://github.com/RoaringBitmap.png?size=40" width="16" height="16" /> **[RoaringBitmap/roaring-rs](https://github.com/RoaringBitmap/roaring-rs)** — Roaring bitmaps <sub>(⭐ **979** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **2M** downloads/week)</sub>
+- <img src="https://github.com/gimli-rs.png?size=40" width="16" height="16" /> **[gimli-rs/object](https://github.com/gimli-rs/object)** — Object file reader and writer <sub>(⭐ **885** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **18.2M** downloads/week)</sub>
+- <img src="https://github.com/googlefonts.png?size=40" width="16" height="16" /> **[googlefonts/fontations](https://github.com/googlefonts/fontations)** — Font parsing and hinting <sub>(⭐ **875** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **8.2M** downloads/week)</sub>
+- <img src="https://github.com/Lokathor.png?size=40" width="16" height="16" /> **[Lokathor/tinyvec](https://github.com/Lokathor/tinyvec)** — Safe inline vectors <sub>(⭐ **759** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **31.4M** downloads/week)</sub>
+- <img src="https://github.com/fancy-regex.png?size=40" width="16" height="16" /> **[fancy-regex/fancy-regex](https://github.com/fancy-regex/fancy-regex)** — Regex with backreferences and lookaround <sub>(⭐ **655** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **14.6M** downloads/week)</sub>
+- <img src="https://github.com/georust.png?size=40" width="16" height="16" /> **[georust/rstar](https://github.com/georust/rstar)** — R*-tree spatial index <sub>(⭐ **568** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **2.4M** downloads/week)</sub>
+- <img src="https://github.com/zip-rs.png?size=40" width="16" height="16" /> **[zip-rs/zip2](https://github.com/zip-rs/zip2)** — ZIP archive library <sub>(⭐ **398** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **12.8M** downloads/week)</sub>
+- <img src="https://github.com/ia0.png?size=40" width="16" height="16" /> **[ia0/data-encoding](https://github.com/ia0/data-encoding)** — Base64 and other encodings <sub>(⭐ **208** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **20.6M** downloads/week)</sub>
+- <img src="https://github.com/webrtc-rs.png?size=40" width="16" height="16" /> **[webrtc-rs/rtc](https://github.com/webrtc-rs/rtc)** — WebRTC stack <sub>(⭐ **192** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **199.6k** downloads/week)</sub>
+- <img src="https://github.com/Hexagon.png?size=40" width="16" height="16" /> **[Hexagon/croner-rust](https://github.com/Hexagon/croner-rust)** — Cron expression parser <sub>(⭐ **98** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="12" alt="crates.io" /> **930k** downloads/week)</sub>
+
+</details>
+
+## Other languages
+
+- **C#:** [ImageSharp](https://github.com/SixLabors/ImageSharp), [AngleSharp](https://github.com/AngleSharp/AngleSharp), [markdig](https://github.com/xoofx/markdig) +5 more
+- **PHP:** [symfony](https://github.com/symfony/symfony), [monolog](https://github.com/Seldaek/monolog), [uuid](https://github.com/ramsey/uuid) +6 more
+- **Java:** [gson](https://github.com/google/gson), [JSqlParser](https://github.com/JSQLParser/JSqlParser), [commonmark-java](https://github.com/commonmark/commonmark-java) +2 more
+- **Ruby:** [hashie](https://github.com/hashie/hashie), [rubyzip](https://github.com/rubyzip/rubyzip), [rexml](https://github.com/ruby/rexml) +2 more
+- **C++:** [fmt](https://github.com/fmtlib/fmt), [simdjson](https://github.com/simdjson/simdjson), [pcl](https://github.com/PointCloudLibrary/pcl) +2 more
