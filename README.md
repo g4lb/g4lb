@@ -21,7 +21,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Monitoring system <sub>(⭐ **67.6k**)</sub>
 
 <details>
-<summary>More Go contributions (67)</summary>
+<summary>More Go contributions (68)</summary>
 
 - <img src="https://github.com/usememos.png?size=40" width="16" height="16" /> **[usememos/memos](https://github.com/usememos/memos)** — Self-hosted note service <sub>(⭐ **64.7k**)</sub>
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
@@ -67,6 +67,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/alecthomas.png?size=40" width="16" height="16" /> **[alecthomas/chroma](https://github.com/alecthomas/chroma)** — Syntax highlighting <sub>(⭐ **5.1k**)</sub>
 - <img src="https://github.com/uptrace.png?size=40" width="16" height="16" /> **[uptrace/bun](https://github.com/uptrace/bun)** — SQL-first ORM <sub>(⭐ **5k**)</sub>
 - <img src="https://github.com/olekukonko.png?size=40" width="16" height="16" /> **[olekukonko/tablewriter](https://github.com/olekukonko/tablewriter)** — ASCII table writer <sub>(⭐ **4.8k**)</sub>
+- <img src="https://github.com/knadh.png?size=40" width="16" height="16" /> **[knadh/koanf](https://github.com/knadh/koanf)** — Configuration management <sub>(⭐ **4.3k**)</sub>
 - <img src="https://github.com/go-ozzo.png?size=40" width="16" height="16" /> **[go-ozzo/ozzo-validation](https://github.com/go-ozzo/ozzo-validation)** — Data validation <sub>(⭐ **4.2k**)</sub>
 - <img src="https://github.com/itchyny.png?size=40" width="16" height="16" /> **[itchyny/gojq](https://github.com/itchyny/gojq)** — jq in pure Go <sub>(⭐ **3.8k**)</sub>
 - <img src="https://github.com/getkin.png?size=40" width="16" height="16" /> **[getkin/kin-openapi](https://github.com/getkin/kin-openapi)** — OpenAPI toolkit <sub>(⭐ **3.3k**)</sub>
