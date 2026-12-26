@@ -11,7 +11,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - **[smallvec/smallvec](https://github.com/smallvec/smallvec/pull/981)** — up to 84% less run time to collect from an iterator
 - **[trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog/pull/5608)** — up to 78% less run time to decode escaped unicode
 
-🛡️ **18 published security advisories**, for example in [MQTT.js](https://github.com/mqttjs/MQTT.js/security/advisories/GHSA-6449-rfpg-vr59), [isomorphic-git](https://github.com/isomorphic-git/isomorphic-git/security/advisories/GHSA-c5q5-fg8m-fvvm) and [graphql-go](https://github.com/graph-gophers/graphql-go/security/advisories/GHSA-jgwh-hqm4-4r9v).
+🛡️ **19 published security advisories**, for example in [MQTT.js](https://github.com/mqttjs/MQTT.js/security/advisories/GHSA-6449-rfpg-vr59), [isomorphic-git](https://github.com/isomorphic-git/isomorphic-git/security/advisories/GHSA-c5q5-fg8m-fvvm) and [graphql-go](https://github.com/graph-gophers/graphql-go/security/advisories/GHSA-jgwh-hqm4-4r9v).
 
 ## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" alt="Go" width="24" height="24" /> Go
 
