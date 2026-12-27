@@ -21,7 +21,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Monitoring system <sub>(⭐ **67.6k**)</sub>
 
 <details>
-<summary>More Go contributions (69)</summary>
+<summary>More Go contributions (70)</summary>
 
 - <img src="https://github.com/usememos.png?size=40" width="16" height="16" /> **[usememos/memos](https://github.com/usememos/memos)** — Self-hosted note service <sub>(⭐ **64.7k**)</sub>
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
@@ -90,6 +90,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/andybalholm.png?size=40" width="16" height="16" /> **[andybalholm/cascadia](https://github.com/andybalholm/cascadia)** — CSS selector library <sub>(⭐ **760**)</sub>
 - <img src="https://github.com/pion.png?size=40" width="16" height="16" /> **[pion/rtp](https://github.com/pion/rtp)** — RTP packets <sub>(⭐ **483**)</sub>
 - <img src="https://github.com/apache.png?size=40" width="16" height="16" /> **[apache/arrow-go](https://github.com/apache/arrow-go)** — Apache Arrow for Go <sub>(⭐ **424**)</sub>
+- <img src="https://github.com/pion.png?size=40" width="16" height="16" /> **[pion/sctp](https://github.com/pion/sctp)** — SCTP for WebRTC data channels <sub>(⭐ **266**)</sub>
 - <img src="https://github.com/bluenviron.png?size=40" width="16" height="16" /> **[bluenviron/mediacommon](https://github.com/bluenviron/mediacommon)** — Media codecs and formats <sub>(⭐ **106**)</sub>
 - <img src="https://github.com/pion.png?size=40" width="16" height="16" /> **[pion/format](https://github.com/pion/format)** — Media container parsers <sub>(⭐ **2**)</sub>
 
