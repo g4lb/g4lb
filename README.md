@@ -21,7 +21,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Monitoring system <sub>(⭐ **67.6k**)</sub>
 
 <details>
-<summary>More Go contributions (68)</summary>
+<summary>More Go contributions (69)</summary>
 
 - <img src="https://github.com/usememos.png?size=40" width="16" height="16" /> **[usememos/memos](https://github.com/usememos/memos)** — Self-hosted note service <sub>(⭐ **64.7k**)</sub>
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
@@ -46,6 +46,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/juicedata.png?size=40" width="16" height="16" /> **[juicedata/juicefs](https://github.com/juicedata/juicefs)** — Distributed POSIX file system <sub>(⭐ **14.8k**)</sub>
 - <img src="https://github.com/jackc.png?size=40" width="16" height="16" /> **[jackc/pgx](https://github.com/jackc/pgx)** — PostgreSQL driver <sub>(⭐ **14.5k**)</sub>
 - <img src="https://github.com/gogf.png?size=40" width="16" height="16" /> **[gogf/gf](https://github.com/gogf/gf)** — Application framework <sub>(⭐ **13.3k**)</sub>
+- <img src="https://github.com/IBM.png?size=40" width="16" height="16" /> **[IBM/sarama](https://github.com/IBM/sarama)** — Kafka client <sub>(⭐ **12.5k**)</sub>
 - <img src="https://github.com/charmbracelet.png?size=40" width="16" height="16" /> **[charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss)** — Terminal layout and styles <sub>(⭐ **12.2k**)</sub>
 - <img src="https://github.com/kubescape.png?size=40" width="16" height="16" /> **[kubescape/kubescape](https://github.com/kubescape/kubescape)** — Kubernetes security scanner <sub>(⭐ **12k**)</sub>
 - <img src="https://github.com/shirou.png?size=40" width="16" height="16" /> **[shirou/gopsutil](https://github.com/shirou/gopsutil)** — System and process metrics <sub>(⭐ **11.9k**)</sub>
@@ -103,7 +104,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/juliangruber.png?size=40" width="16" height="16" /> **[juliangruber/balanced-match](https://github.com/juliangruber/balanced-match)** — Balanced bracket matcher <sub>(⭐ **135** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **628.8M** downloads/week)</sub>
 
 <details>
-<summary>More TypeScript contributions (61)</summary>
+<summary>More TypeScript contributions (62)</summary>
 
 - <img src="https://github.com/kaelzhang.png?size=40" width="16" height="16" /> **[kaelzhang/node-ignore](https://github.com/kaelzhang/node-ignore)** — .gitignore rules matcher <sub>(⭐ **508** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **454.6M** downloads/week)</sub>
 - <img src="https://github.com/made-in-common.png?size=40" width="16" height="16" /> **[made-in-common/magic-string](https://github.com/made-in-common/magic-string)** — String edits with source maps <sub>(⭐ **2.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **429.7M** downloads/week)</sub>
@@ -129,6 +130,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/reduxjs.png?size=40" width="16" height="16" /> **[reduxjs/reselect](https://github.com/reduxjs/reselect)** — Selector library for Redux <sub>(⭐ **19k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **103.6M** downloads/week)</sub>
 - <img src="https://github.com/BridgeAR.png?size=40" width="16" height="16" /> **[BridgeAR/safe-stable-stringify](https://github.com/BridgeAR/safe-stable-stringify)** — Safe JSON.stringify <sub>(⭐ **254** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **99.1M** downloads/week)</sub>
 - <img src="https://github.com/immerjs.png?size=40" width="16" height="16" /> **[immerjs/immer](https://github.com/immerjs/immer)** — Immutable state <sub>(⭐ **29k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **96.8M** downloads/week)</sub>
+- <img src="https://github.com/ljharb.png?size=40" width="16" height="16" /> **[ljharb/shell-quote](https://github.com/ljharb/shell-quote)** — Shell quoting and parsing <sub>(⭐ **71** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **93.2M** downloads/week)</sub>
 - <img src="https://github.com/toss.png?size=40" width="16" height="16" /> **[toss/es-toolkit](https://github.com/toss/es-toolkit)** — Utility library <sub>(⭐ **11.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **82.8M** downloads/week)</sub>
 - <img src="https://github.com/43081j.png?size=40" width="16" height="16" /> **[43081j/fast-wrap-ansi](https://github.com/43081j/fast-wrap-ansi)** — ANSI-aware text wrapper <sub>(⭐ **12** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **82.7M** downloads/week)</sub>
 - <img src="https://github.com/pinojs.png?size=40" width="16" height="16" /> **[pinojs/pino](https://github.com/pinojs/pino)** — JSON logger <sub>(⭐ **18.3k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **81.9M** downloads/week)</sub>
