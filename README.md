@@ -21,7 +21,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Monitoring system <sub>(⭐ **67.6k**)</sub>
 
 <details>
-<summary>More Go contributions (71)</summary>
+<summary>More Go contributions (72)</summary>
 
 - <img src="https://github.com/usememos.png?size=40" width="16" height="16" /> **[usememos/memos](https://github.com/usememos/memos)** — Self-hosted note service <sub>(⭐ **64.7k**)</sub>
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
@@ -75,6 +75,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/getkin.png?size=40" width="16" height="16" /> **[getkin/kin-openapi](https://github.com/getkin/kin-openapi)** — OpenAPI toolkit <sub>(⭐ **3.3k**)</sub>
 - <img src="https://github.com/twmb.png?size=40" width="16" height="16" /> **[twmb/franz-go](https://github.com/twmb/franz-go)** — Kafka client <sub>(⭐ **3.2k**)</sub>
 - <img src="https://github.com/redis.png?size=40" width="16" height="16" /> **[redis/rueidis](https://github.com/redis/rueidis)** — Redis client <sub>(⭐ **3k**)</sub>
+- <img src="https://github.com/maypok86.png?size=40" width="16" height="16" /> **[maypok86/otter](https://github.com/maypok86/otter)** — High-performance in-memory cache for Go <sub>(⭐ **2.7k**)</sub>
 - <img src="https://github.com/k3s-io.png?size=40" width="16" height="16" /> **[k3s-io/kine](https://github.com/k3s-io/kine)** — etcd shim for SQL databases <sub>(⭐ **2.4k**)</sub>
 - <img src="https://github.com/gookit.png?size=40" width="16" height="16" /> **[gookit/goutil](https://github.com/gookit/goutil)** — Go utility library <sub>(⭐ **2.4k**)</sub>
 - <img src="https://github.com/gocarina.png?size=40" width="16" height="16" /> **[gocarina/gocsv](https://github.com/gocarina/gocsv)** — CSV marshaling <sub>(⭐ **2.2k**)</sub>
@@ -183,7 +184,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/python-poetry.png?size=40" width="16" height="16" /> **[python-poetry/tomlkit](https://github.com/python-poetry/tomlkit)** — TOML parser that keeps style <sub>(⭐ **871** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **143.6M** downloads/week)</sub>
 
 <details>
-<summary>More Python contributions (39)</summary>
+<summary>More Python contributions (40)</summary>
 
 - <img src="https://github.com/fsspec.png?size=40" width="16" height="16" /> **[fsspec/filesystem_spec](https://github.com/fsspec/filesystem_spec)** — Filesystem interface <sub>(⭐ **1.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **141.7M** downloads/week)</sub>
 - <img src="https://github.com/aio-libs.png?size=40" width="16" height="16" /> **[aio-libs/aiohappyeyeballs](https://github.com/aio-libs/aiohappyeyeballs)** — Happy Eyeballs algorithm <sub>(⭐ **47** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **121M** downloads/week)</sub>
@@ -213,6 +214,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/prettytable.png?size=40" width="16" height="16" /> **[prettytable/prettytable](https://github.com/prettytable/prettytable)** — ASCII table printer <sub>(⭐ **1.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **12.1M** downloads/week)</sub>
 - <img src="https://github.com/skorokithakis.png?size=40" width="16" height="16" /> **[skorokithakis/shortuuid](https://github.com/skorokithakis/shortuuid)** — Short URL-safe UUIDs <sub>(⭐ **2.2k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **6.5M** downloads/week)</sub>
 - <img src="https://github.com/icalendar.png?size=40" width="16" height="16" /> **[icalendar/icalendar](https://github.com/icalendar/icalendar)** — iCalendar parser for Python <sub>(⭐ **1.2k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **5.9M** downloads/week)</sub>
+- <img src="https://github.com/bear.png?size=40" width="16" height="16" /> **[bear/parsedatetime](https://github.com/bear/parsedatetime)** — Natural language date parser for Python <sub>(⭐ **712** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **5.4M** downloads/week)</sub>
 - <img src="https://github.com/elastic.png?size=40" width="16" height="16" /> **[elastic/elastic-transport-python](https://github.com/elastic/elastic-transport-python)** — Transport layer for the Elasticsearch clients <sub>(⭐ **25** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **5.1M** downloads/week)</sub>
 - <img src="https://github.com/r1chardj0n3s.png?size=40" width="16" height="16" /> **[r1chardj0n3s/parse](https://github.com/r1chardj0n3s/parse)** — String parser <sub>(⭐ **1.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **3.9M** downloads/week)</sub>
 - <img src="https://github.com/eliben.png?size=40" width="16" height="16" /> **[eliben/pyelftools](https://github.com/eliben/pyelftools)** — ELF and DWARF parser <sub>(⭐ **2.3k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **3.3M** downloads/week)</sub>
@@ -281,4 +283,4 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - **PHP:** [symfony](https://github.com/symfony/symfony), [monolog](https://github.com/Seldaek/monolog), [uuid](https://github.com/ramsey/uuid) +6 more
 - **Java:** [gson](https://github.com/google/gson), [JSqlParser](https://github.com/JSQLParser/JSqlParser), [commonmark-java](https://github.com/commonmark/commonmark-java) +2 more
 - **Ruby:** [hashie](https://github.com/hashie/hashie), [rubyzip](https://github.com/rubyzip/rubyzip), [rexml](https://github.com/ruby/rexml) +4 more
-- **C++:** [fmt](https://github.com/fmtlib/fmt), [simdjson](https://github.com/simdjson/simdjson), [pcl](https://github.com/PointCloudLibrary/pcl) +2 more
+- **C++:** [fmt](https://github.com/fmtlib/fmt), [simdjson](https://github.com/simdjson/simdjson), [pcl](https://github.com/PointCloudLibrary/pcl) +3 more
