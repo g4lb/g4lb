@@ -21,7 +21,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Monitoring system <sub>(⭐ **67.6k**)</sub>
 
 <details>
-<summary>More Go contributions (70)</summary>
+<summary>More Go contributions (71)</summary>
 
 - <img src="https://github.com/usememos.png?size=40" width="16" height="16" /> **[usememos/memos](https://github.com/usememos/memos)** — Self-hosted note service <sub>(⭐ **64.7k**)</sub>
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
@@ -45,6 +45,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/go-sql-driver.png?size=40" width="16" height="16" /> **[go-sql-driver/mysql](https://github.com/go-sql-driver/mysql)** — MySQL driver <sub>(⭐ **15.3k**)</sub>
 - <img src="https://github.com/juicedata.png?size=40" width="16" height="16" /> **[juicedata/juicefs](https://github.com/juicedata/juicefs)** — Distributed POSIX file system <sub>(⭐ **14.8k**)</sub>
 - <img src="https://github.com/jackc.png?size=40" width="16" height="16" /> **[jackc/pgx](https://github.com/jackc/pgx)** — PostgreSQL driver <sub>(⭐ **14.5k**)</sub>
+- <img src="https://github.com/coredns.png?size=40" width="16" height="16" /> **[coredns/coredns](https://github.com/coredns/coredns)** — DNS server <sub>(⭐ **14.5k**)</sub>
 - <img src="https://github.com/gogf.png?size=40" width="16" height="16" /> **[gogf/gf](https://github.com/gogf/gf)** — Application framework <sub>(⭐ **13.3k**)</sub>
 - <img src="https://github.com/IBM.png?size=40" width="16" height="16" /> **[IBM/sarama](https://github.com/IBM/sarama)** — Kafka client <sub>(⭐ **12.5k**)</sub>
 - <img src="https://github.com/charmbracelet.png?size=40" width="16" height="16" /> **[charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss)** — Terminal layout and styles <sub>(⭐ **12.2k**)</sub>
@@ -279,5 +280,5 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - **C#:** [ImageSharp](https://github.com/SixLabors/ImageSharp), [AngleSharp](https://github.com/AngleSharp/AngleSharp), [markdig](https://github.com/xoofx/markdig) +5 more
 - **PHP:** [symfony](https://github.com/symfony/symfony), [monolog](https://github.com/Seldaek/monolog), [uuid](https://github.com/ramsey/uuid) +6 more
 - **Java:** [gson](https://github.com/google/gson), [JSqlParser](https://github.com/JSQLParser/JSqlParser), [commonmark-java](https://github.com/commonmark/commonmark-java) +2 more
-- **Ruby:** [hashie](https://github.com/hashie/hashie), [rubyzip](https://github.com/rubyzip/rubyzip), [rexml](https://github.com/ruby/rexml) +2 more
+- **Ruby:** [hashie](https://github.com/hashie/hashie), [rubyzip](https://github.com/rubyzip/rubyzip), [rexml](https://github.com/ruby/rexml) +3 more
 - **C++:** [fmt](https://github.com/fmtlib/fmt), [simdjson](https://github.com/simdjson/simdjson), [pcl](https://github.com/PointCloudLibrary/pcl) +2 more
