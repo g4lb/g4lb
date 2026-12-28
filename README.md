@@ -280,5 +280,5 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - **C#:** [ImageSharp](https://github.com/SixLabors/ImageSharp), [AngleSharp](https://github.com/AngleSharp/AngleSharp), [markdig](https://github.com/xoofx/markdig) +5 more
 - **PHP:** [symfony](https://github.com/symfony/symfony), [monolog](https://github.com/Seldaek/monolog), [uuid](https://github.com/ramsey/uuid) +6 more
 - **Java:** [gson](https://github.com/google/gson), [JSqlParser](https://github.com/JSQLParser/JSqlParser), [commonmark-java](https://github.com/commonmark/commonmark-java) +2 more
-- **Ruby:** [hashie](https://github.com/hashie/hashie), [rubyzip](https://github.com/rubyzip/rubyzip), [rexml](https://github.com/ruby/rexml) +3 more
+- **Ruby:** [hashie](https://github.com/hashie/hashie), [rubyzip](https://github.com/rubyzip/rubyzip), [rexml](https://github.com/ruby/rexml) +4 more
 - **C++:** [fmt](https://github.com/fmtlib/fmt), [simdjson](https://github.com/simdjson/simdjson), [pcl](https://github.com/PointCloudLibrary/pcl) +2 more
