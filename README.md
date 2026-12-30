@@ -21,7 +21,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Monitoring system <sub>(⭐ **67.6k**)</sub>
 
 <details>
-<summary>More Go contributions (73)</summary>
+<summary>More Go contributions (74)</summary>
 
 - <img src="https://github.com/usememos.png?size=40" width="16" height="16" /> **[usememos/memos](https://github.com/usememos/memos)** — Self-hosted note service <sub>(⭐ **64.7k**)</sub>
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
@@ -63,6 +63,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/anacrolix.png?size=40" width="16" height="16" /> **[anacrolix/torrent](https://github.com/anacrolix/torrent)** — BitTorrent library <sub>(⭐ **6.1k**)</sub>
 - <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/client_golang](https://github.com/prometheus/client_golang)** — Prometheus client <sub>(⭐ **6k**)</sub>
 - <img src="https://github.com/klauspost.png?size=40" width="16" height="16" /> **[klauspost/compress](https://github.com/klauspost/compress)** — Compression library <sub>(⭐ **5.7k**)</sub>
+- <img src="https://github.com/modelcontextprotocol.png?size=40" width="16" height="16" /> **[modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk)** — MCP Go SDK <sub>(⭐ **5.5k**)</sub>
 - <img src="https://github.com/brianvoe.png?size=40" width="16" height="16" /> **[brianvoe/gofakeit](https://github.com/brianvoe/gofakeit)** — Fake data generator <sub>(⭐ **5.4k**)</sub>
 - <img src="https://github.com/duke-git.png?size=40" width="16" height="16" /> **[duke-git/lancet](https://github.com/duke-git/lancet)** — Utility library <sub>(⭐ **5.3k**)</sub>
 - <img src="https://github.com/dromara.png?size=40" width="16" height="16" /> **[dromara/carbon](https://github.com/dromara/carbon)** — Time package <sub>(⭐ **5.2k**)</sub>
@@ -182,11 +183,12 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/pypa.png?size=40" width="16" height="16" /> **[pypa/packaging](https://github.com/pypa/packaging)** — Packaging utilities <sub>(⭐ **757** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **439.8M** downloads/week)</sub>
 - <img src="https://github.com/eliben.png?size=40" width="16" height="16" /> **[eliben/pycparser](https://github.com/eliben/pycparser)** — C parser <sub>(⭐ **3.6k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **286.2M** downloads/week)</sub>
 - <img src="https://github.com/executablebooks.png?size=40" width="16" height="16" /> **[executablebooks/markdown-it-py](https://github.com/executablebooks/markdown-it-py)** — Markdown parser <sub>(⭐ **1.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **163.3M** downloads/week)</sub>
-- <img src="https://github.com/python-poetry.png?size=40" width="16" height="16" /> **[python-poetry/tomlkit](https://github.com/python-poetry/tomlkit)** — TOML parser that keeps style <sub>(⭐ **871** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **143.6M** downloads/week)</sub>
+- <img src="https://github.com/cpburnz.png?size=40" width="16" height="16" /> **[cpburnz/python-pathspec](https://github.com/cpburnz/python-pathspec)** — Gitignore-style path matching <sub>(⭐ **240** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **146.4M** downloads/week)</sub>
 
 <details>
-<summary>More Python contributions (41)</summary>
+<summary>More Python contributions (42)</summary>
 
+- <img src="https://github.com/python-poetry.png?size=40" width="16" height="16" /> **[python-poetry/tomlkit](https://github.com/python-poetry/tomlkit)** — TOML parser that keeps style <sub>(⭐ **871** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **143.6M** downloads/week)</sub>
 - <img src="https://github.com/fsspec.png?size=40" width="16" height="16" /> **[fsspec/filesystem_spec](https://github.com/fsspec/filesystem_spec)** — Filesystem interface <sub>(⭐ **1.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **141.7M** downloads/week)</sub>
 - <img src="https://github.com/aio-libs.png?size=40" width="16" height="16" /> **[aio-libs/aiohappyeyeballs](https://github.com/aio-libs/aiohappyeyeballs)** — Happy Eyeballs algorithm <sub>(⭐ **47** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **121M** downloads/week)</sub>
 - <img src="https://github.com/sysid.png?size=40" width="16" height="16" /> **[sysid/sse-starlette](https://github.com/sysid/sse-starlette)** — Server-sent events for Starlette <sub>(⭐ **865** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **104.3M** downloads/week)</sub>
@@ -239,8 +241,9 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/oxc-project.png?size=40" width="16" height="16" /> **[oxc-project/oxc](https://github.com/oxc-project/oxc)** — JavaScript parser, linter and minifier <sub>(⭐ **24k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **223.4k** downloads/week)</sub>
 
 <details>
-<summary>More Rust contributions (35)</summary>
+<summary>More Rust contributions (36)</summary>
 
+- <img src="https://github.com/Automattic.png?size=40" width="16" height="16" /> **[Automattic/harper](https://github.com/Automattic/harper)** — Grammar checker <sub>(⭐ **18.7k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **20.3k** downloads/week)</sub>
 - <img src="https://github.com/transact-rs.png?size=40" width="16" height="16" /> **[transact-rs/sqlx](https://github.com/transact-rs/sqlx)** — Async SQL toolkit <sub>(⭐ **17.9k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **6.9M** downloads/week)</sub>
 - <img src="https://github.com/clap-rs.png?size=40" width="16" height="16" /> **[clap-rs/clap](https://github.com/clap-rs/clap)** — Command-line argument parser <sub>(⭐ **17.1k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **29.9M** downloads/week)</sub>
 - <img src="https://github.com/rolldown.png?size=40" width="16" height="16" /> **[rolldown/rolldown](https://github.com/rolldown/rolldown)** — JavaScript bundler <sub>(⭐ **14.2k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **221.3M** downloads/week)</sub>
