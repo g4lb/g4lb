@@ -4,12 +4,12 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 
 ### Best results
 
+- **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver/pull/5101)** — up to 99% less run time to look up an RM resource class
 - **[isaacs/node-lru-cache](https://github.com/isaacs/node-lru-cache/pull/445)** — up to 97% less run time to create a cache
 - **[AngleSharp/AngleSharp](https://github.com/AngleSharp/AngleSharp/pull/1476)** — up to 97% less run time to parse HTML with many meta elements
 - **[image-rs/image](https://github.com/image-rs/image/pull/3147)** — up to 91% less run time to convert Luma8 pixels to RGBA8
 - **[qax-os/excelize](https://github.com/qax-os/excelize/pull/2588)** — up to 87% less run time to format a date
 - **[smallvec/smallvec](https://github.com/smallvec/smallvec/pull/981)** — up to 84% less run time to collect from an iterator
-- **[trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog/pull/5608)** — up to 78% less run time to decode escaped unicode
 
 🛡️ **23 published security advisories**, for example in [MQTT.js](https://github.com/mqttjs/MQTT.js/security/advisories/GHSA-6449-rfpg-vr59), [isomorphic-git](https://github.com/isomorphic-git/isomorphic-git/security/advisories/GHSA-c5q5-fg8m-fvvm) and [graphql-go](https://github.com/graph-gophers/graphql-go/security/advisories/GHSA-jgwh-hqm4-4r9v).
 
@@ -241,13 +241,14 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/oxc-project.png?size=40" width="16" height="16" /> **[oxc-project/oxc](https://github.com/oxc-project/oxc)** — JavaScript parser, linter and minifier <sub>(⭐ **24k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **223.4k** downloads/week)</sub>
 
 <details>
-<summary>More Rust contributions (36)</summary>
+<summary>More Rust contributions (37)</summary>
 
 - <img src="https://github.com/Automattic.png?size=40" width="16" height="16" /> **[Automattic/harper](https://github.com/Automattic/harper)** — Grammar checker <sub>(⭐ **18.7k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **20.3k** downloads/week)</sub>
 - <img src="https://github.com/transact-rs.png?size=40" width="16" height="16" /> **[transact-rs/sqlx](https://github.com/transact-rs/sqlx)** — Async SQL toolkit <sub>(⭐ **17.9k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **6.9M** downloads/week)</sub>
 - <img src="https://github.com/clap-rs.png?size=40" width="16" height="16" /> **[clap-rs/clap](https://github.com/clap-rs/clap)** — Command-line argument parser <sub>(⭐ **17.1k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **29.9M** downloads/week)</sub>
 - <img src="https://github.com/rolldown.png?size=40" width="16" height="16" /> **[rolldown/rolldown](https://github.com/rolldown/rolldown)** — JavaScript bundler <sub>(⭐ **14.2k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **221.3M** downloads/week)</sub>
 - <img src="https://github.com/GitoxideLabs.png?size=40" width="16" height="16" /> **[GitoxideLabs/gitoxide](https://github.com/GitoxideLabs/gitoxide)** — Git in pure Rust <sub>(⭐ **12.3k**)</sub>
+- <img src="https://github.com/nvdriver.png?size=40" width="16" height="16" /> **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** — Rust Linux kernel driver for NVIDIA GPUs <sub>(⭐ **10.8k**)</sub>
 - <img src="https://github.com/lance-format.png?size=40" width="16" height="16" /> **[lance-format/lance](https://github.com/lance-format/lance)** — Columnar data format for AI <sub>(⭐ **7.5k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **232.3k** downloads/week)</sub>
 - <img src="https://github.com/GreptimeTeam.png?size=40" width="16" height="16" /> **[GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb)** — Time-series database <sub>(⭐ **6.9k**)</sub>
 - <img src="https://github.com/image-rs.png?size=40" width="16" height="16" /> **[image-rs/image](https://github.com/image-rs/image)** — Image encoding and decoding <sub>(⭐ **6k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **11.4M** downloads/week)</sub>
