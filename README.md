@@ -17,12 +17,13 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 
 - <img src="https://github.com/fatedier.png?size=40" width="16" height="16" /> **[fatedier/frp](https://github.com/fatedier/frp)** — Fast reverse proxy <sub>(⭐ **111.1k**)</sub>
 - <img src="https://github.com/gohugoio.png?size=40" width="16" height="16" /> **[gohugoio/hugo](https://github.com/gohugoio/hugo)** — Static site generator <sub>(⭐ **90.6k**)</sub>
+- <img src="https://github.com/caddyserver.png?size=40" width="16" height="16" /> **[caddyserver/caddy](https://github.com/caddyserver/caddy)** — Web server with automatic HTTPS <sub>(⭐ **80.7k**)</sub>
 - <img src="https://github.com/moby.png?size=40" width="16" height="16" /> **[moby/moby](https://github.com/moby/moby)** — Container engine behind Docker <sub>(⭐ **72.4k**)</sub>
-- <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Monitoring system <sub>(⭐ **67.6k**)</sub>
 
 <details>
-<summary>More Go contributions (74)</summary>
+<summary>More Go contributions (75)</summary>
 
+- <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Monitoring system <sub>(⭐ **67.6k**)</sub>
 - <img src="https://github.com/usememos.png?size=40" width="16" height="16" /> **[usememos/memos](https://github.com/usememos/memos)** — Self-hosted note service <sub>(⭐ **64.7k**)</sub>
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
 - <img src="https://github.com/ethereum.png?size=40" width="16" height="16" /> **[ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)** — Ethereum client <sub>(⭐ **51.5k**)</sub>
@@ -188,7 +189,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/cpburnz.png?size=40" width="16" height="16" /> **[cpburnz/python-pathspec](https://github.com/cpburnz/python-pathspec)** — Gitignore-style path matching <sub>(⭐ **240** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **146.4M** downloads/week)</sub>
 
 <details>
-<summary>More Python contributions (42)</summary>
+<summary>More Python contributions (43)</summary>
 
 - <img src="https://github.com/python-poetry.png?size=40" width="16" height="16" /> **[python-poetry/tomlkit](https://github.com/python-poetry/tomlkit)** — TOML parser that keeps style <sub>(⭐ **871** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **143.6M** downloads/week)</sub>
 - <img src="https://github.com/fsspec.png?size=40" width="16" height="16" /> **[fsspec/filesystem_spec](https://github.com/fsspec/filesystem_spec)** — Filesystem interface <sub>(⭐ **1.4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **141.7M** downloads/week)</sub>
@@ -214,6 +215,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/tobymao.png?size=40" width="16" height="16" /> **[tobymao/sqlglot](https://github.com/tobymao/sqlglot)** — SQL parser & transpiler <sub>(⭐ **9.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **22M** downloads/week)</sub>
 - <img src="https://github.com/graphql-python.png?size=40" width="16" height="16" /> **[graphql-python/graphql-core](https://github.com/graphql-python/graphql-core)** — GraphQL implementation <sub>(⭐ **536** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **19.4M** downloads/week)</sub>
 - <img src="https://github.com/python-semver.png?size=40" width="16" height="16" /> **[python-semver/python-semver](https://github.com/python-semver/python-semver)** — Semantic versioning <sub>(⭐ **526** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **18.4M** downloads/week)</sub>
+- <img src="https://github.com/PyMySQL.png?size=40" width="16" height="16" /> **[PyMySQL/PyMySQL](https://github.com/PyMySQL/PyMySQL)** — Pure-Python MySQL client <sub>(⭐ **7.9k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **17.5M** downloads/week)</sub>
 - <img src="https://github.com/piskvorky.png?size=40" width="16" height="16" /> **[piskvorky/smart_open](https://github.com/piskvorky/smart_open)** — Cloud file streaming <sub>(⭐ **3.5k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **14.9M** downloads/week)</sub>
 - <img src="https://github.com/qlustered.png?size=40" width="16" height="16" /> **[qlustered/deepdiff](https://github.com/qlustered/deepdiff)** — Deep diff of Python objects <sub>(⭐ **2.5k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **14.7M** downloads/week)</sub>
 - <img src="https://github.com/daviddrysdale.png?size=40" width="16" height="16" /> **[daviddrysdale/python-phonenumbers](https://github.com/daviddrysdale/python-phonenumbers)** — Phone number parsing <sub>(⭐ **3.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" height="12" alt="PyPI" /> **12.5M** downloads/week)</sub>
