@@ -250,7 +250,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/oxc-project.png?size=40" width="16" height="16" /> **[oxc-project/oxc](https://github.com/oxc-project/oxc)** — JavaScript parser, linter and minifier <sub>(⭐ **24k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **223.4k** downloads/week)</sub>
 
 <details>
-<summary>More Rust contributions (38)</summary>
+<summary>More Rust contributions (39)</summary>
 
 - <img src="https://github.com/Automattic.png?size=40" width="16" height="16" /> **[Automattic/harper](https://github.com/Automattic/harper)** — Grammar checker <sub>(⭐ **18.7k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **20.3k** downloads/week)</sub>
 - <img src="https://github.com/transact-rs.png?size=40" width="16" height="16" /> **[transact-rs/sqlx](https://github.com/transact-rs/sqlx)** — Async SQL toolkit <sub>(⭐ **17.9k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **6.9M** downloads/week)</sub>
@@ -286,6 +286,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/Lokathor.png?size=40" width="16" height="16" /> **[Lokathor/tinyvec](https://github.com/Lokathor/tinyvec)** — Safe inline vectors <sub>(⭐ **759** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **31.4M** downloads/week)</sub>
 - <img src="https://github.com/fancy-regex.png?size=40" width="16" height="16" /> **[fancy-regex/fancy-regex](https://github.com/fancy-regex/fancy-regex)** — Regex with backreferences and lookaround <sub>(⭐ **655** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **14.6M** downloads/week)</sub>
 - <img src="https://github.com/georust.png?size=40" width="16" height="16" /> **[georust/rstar](https://github.com/georust/rstar)** — R*-tree spatial index <sub>(⭐ **568** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **2.4M** downloads/week)</sub>
+- <img src="https://github.com/etemesi254.png?size=40" width="16" height="16" /> **[etemesi254/zune-image](https://github.com/etemesi254/zune-image)** — Image library (zune-inflate gzip decoder) <sub>(⭐ **521** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **2.9M** downloads/week)</sub>
 - <img src="https://github.com/zip-rs.png?size=40" width="16" height="16" /> **[zip-rs/zip2](https://github.com/zip-rs/zip2)** — ZIP archive library <sub>(⭐ **398** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **12.8M** downloads/week)</sub>
 - <img src="https://github.com/ia0.png?size=40" width="16" height="16" /> **[ia0/data-encoding](https://github.com/ia0/data-encoding)** — Base64 and other encodings <sub>(⭐ **208** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **20.6M** downloads/week)</sub>
 - <img src="https://github.com/webrtc-rs.png?size=40" width="16" height="16" /> **[webrtc-rs/rtc](https://github.com/webrtc-rs/rtc)** — WebRTC stack <sub>(⭐ **192** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **199.6k** downloads/week)</sub>
