@@ -17,12 +17,13 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 
 - <img src="https://github.com/fatedier.png?size=40" width="16" height="16" /> **[fatedier/frp](https://github.com/fatedier/frp)** — Fast reverse proxy <sub>(⭐ **111.1k**)</sub>
 - <img src="https://github.com/gohugoio.png?size=40" width="16" height="16" /> **[gohugoio/hugo](https://github.com/gohugoio/hugo)** — Static site generator <sub>(⭐ **90.6k**)</sub>
+- <img src="https://github.com/gin-gonic.png?size=40" width="16" height="16" /> **[gin-gonic/gin](https://github.com/gin-gonic/gin)** — Web framework <sub>(⭐ **89.9k**)</sub>
 - <img src="https://github.com/caddyserver.png?size=40" width="16" height="16" /> **[caddyserver/caddy](https://github.com/caddyserver/caddy)** — Web server with automatic HTTPS <sub>(⭐ **80.7k**)</sub>
-- <img src="https://github.com/moby.png?size=40" width="16" height="16" /> **[moby/moby](https://github.com/moby/moby)** — Container engine behind Docker <sub>(⭐ **72.4k**)</sub>
 
 <details>
-<summary>More Go contributions (77)</summary>
+<summary>More Go contributions (78)</summary>
 
+- <img src="https://github.com/moby.png?size=40" width="16" height="16" /> **[moby/moby](https://github.com/moby/moby)** — Container engine behind Docker <sub>(⭐ **72.4k**)</sub>
 - <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Monitoring system <sub>(⭐ **67.6k**)</sub>
 - <img src="https://github.com/usememos.png?size=40" width="16" height="16" /> **[usememos/memos](https://github.com/usememos/memos)** — Self-hosted note service <sub>(⭐ **64.7k**)</sub>
 - <img src="https://github.com/go-gitea.png?size=40" width="16" height="16" /> **[go-gitea/gitea](https://github.com/go-gitea/gitea)** — Self-hosted Git service <sub>(⭐ **59.2k**)</sub>
@@ -112,7 +113,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/juliangruber.png?size=40" width="16" height="16" /> **[juliangruber/balanced-match](https://github.com/juliangruber/balanced-match)** — Balanced bracket matcher <sub>(⭐ **135** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **628.8M** downloads/week)</sub>
 
 <details>
-<summary>More TypeScript contributions (65)</summary>
+<summary>More TypeScript contributions (66)</summary>
 
 - <img src="https://github.com/kaelzhang.png?size=40" width="16" height="16" /> **[kaelzhang/node-ignore](https://github.com/kaelzhang/node-ignore)** — .gitignore rules matcher <sub>(⭐ **508** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **454.6M** downloads/week)</sub>
 - <img src="https://github.com/made-in-common.png?size=40" width="16" height="16" /> **[made-in-common/magic-string](https://github.com/made-in-common/magic-string)** — String edits with source maps <sub>(⭐ **2.8k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **429.7M** downloads/week)</sub>
@@ -123,6 +124,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/browserslist.png?size=40" width="16" height="16" /> **[browserslist/browserslist](https://github.com/browserslist/browserslist)** — Target browsers for front-end tools <sub>(⭐ **13.6k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **295.4M** downloads/week)</sub>
 - <img src="https://github.com/ljharb.png?size=40" width="16" height="16" /> **[ljharb/qs](https://github.com/ljharb/qs)** — Query string parser <sub>(⭐ **9k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **259.3M** downloads/week)</sub>
 - <img src="https://github.com/fastify.png?size=40" width="16" height="16" /> **[fastify/fast-uri](https://github.com/fastify/fast-uri)** — URI parser and resolver <sub>(⭐ **133** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **231.8M** downloads/week)</sub>
+- <img src="https://github.com/inikulin.png?size=40" width="16" height="16" /> **[inikulin/parse5](https://github.com/inikulin/parse5)** — HTML parser <sub>(⭐ **4k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **230.7M** downloads/week)</sub>
 - <img src="https://github.com/webpack.png?size=40" width="16" height="16" /> **[webpack/enhanced-resolve](https://github.com/webpack/enhanced-resolve)** — Module path resolver for webpack <sub>(⭐ **989** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **218M** downloads/week)</sub>
 - <img src="https://github.com/salesforce.png?size=40" width="16" height="16" /> **[salesforce/tough-cookie](https://github.com/salesforce/tough-cookie)** — HTTP cookie parser and jar <sub>(⭐ **1.1k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **214.9M** downloads/week)</sub>
 - <img src="https://github.com/kpdecker.png?size=40" width="16" height="16" /> **[kpdecker/jsdiff](https://github.com/kpdecker/jsdiff)** — Text diff library <sub>(⭐ **9.2k** · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="12" alt="npm" /> **202.3M** downloads/week)</sub>
