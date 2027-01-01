@@ -21,7 +21,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/moby.png?size=40" width="16" height="16" /> **[moby/moby](https://github.com/moby/moby)** — Container engine behind Docker <sub>(⭐ **72.4k**)</sub>
 
 <details>
-<summary>More Go contributions (76)</summary>
+<summary>More Go contributions (77)</summary>
 
 - <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Monitoring system <sub>(⭐ **67.6k**)</sub>
 - <img src="https://github.com/usememos.png?size=40" width="16" height="16" /> **[usememos/memos](https://github.com/usememos/memos)** — Self-hosted note service <sub>(⭐ **64.7k**)</sub>
@@ -67,6 +67,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/modelcontextprotocol.png?size=40" width="16" height="16" /> **[modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk)** — MCP Go SDK <sub>(⭐ **5.5k**)</sub>
 - <img src="https://github.com/brianvoe.png?size=40" width="16" height="16" /> **[brianvoe/gofakeit](https://github.com/brianvoe/gofakeit)** — Fake data generator <sub>(⭐ **5.4k**)</sub>
 - <img src="https://github.com/duke-git.png?size=40" width="16" height="16" /> **[duke-git/lancet](https://github.com/duke-git/lancet)** — Utility library <sub>(⭐ **5.3k**)</sub>
+- <img src="https://github.com/gdamore.png?size=40" width="16" height="16" /> **[gdamore/tcell](https://github.com/gdamore/tcell)** — Terminal package for Go <sub>(⭐ **5.3k**)</sub>
 - <img src="https://github.com/dromara.png?size=40" width="16" height="16" /> **[dromara/carbon](https://github.com/dromara/carbon)** — Time package <sub>(⭐ **5.2k**)</sub>
 - <img src="https://github.com/alecthomas.png?size=40" width="16" height="16" /> **[alecthomas/chroma](https://github.com/alecthomas/chroma)** — Syntax highlighting <sub>(⭐ **5.1k**)</sub>
 - <img src="https://github.com/uptrace.png?size=40" width="16" height="16" /> **[uptrace/bun](https://github.com/uptrace/bun)** — SQL-first ORM <sub>(⭐ **5k**)</sub>
