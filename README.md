@@ -21,7 +21,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/moby.png?size=40" width="16" height="16" /> **[moby/moby](https://github.com/moby/moby)** — Container engine behind Docker <sub>(⭐ **72.4k**)</sub>
 
 <details>
-<summary>More Go contributions (75)</summary>
+<summary>More Go contributions (76)</summary>
 
 - <img src="https://github.com/prometheus.png?size=40" width="16" height="16" /> **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Monitoring system <sub>(⭐ **67.6k**)</sub>
 - <img src="https://github.com/usememos.png?size=40" width="16" height="16" /> **[usememos/memos](https://github.com/usememos/memos)** — Self-hosted note service <sub>(⭐ **64.7k**)</sub>
@@ -77,6 +77,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/getkin.png?size=40" width="16" height="16" /> **[getkin/kin-openapi](https://github.com/getkin/kin-openapi)** — OpenAPI toolkit <sub>(⭐ **3.3k**)</sub>
 - <img src="https://github.com/twmb.png?size=40" width="16" height="16" /> **[twmb/franz-go](https://github.com/twmb/franz-go)** — Kafka client <sub>(⭐ **3.2k**)</sub>
 - <img src="https://github.com/redis.png?size=40" width="16" height="16" /> **[redis/rueidis](https://github.com/redis/rueidis)** — Redis client <sub>(⭐ **3k**)</sub>
+- <img src="https://github.com/mmcdole.png?size=40" width="16" height="16" /> **[mmcdole/gofeed](https://github.com/mmcdole/gofeed)** — Parse RSS, Atom and JSON feeds in Go <sub>(⭐ **2.9k**)</sub>
 - <img src="https://github.com/maypok86.png?size=40" width="16" height="16" /> **[maypok86/otter](https://github.com/maypok86/otter)** — High-performance in-memory cache for Go <sub>(⭐ **2.7k**)</sub>
 - <img src="https://github.com/k3s-io.png?size=40" width="16" height="16" /> **[k3s-io/kine](https://github.com/k3s-io/kine)** — etcd shim for SQL databases <sub>(⭐ **2.4k**)</sub>
 - <img src="https://github.com/gookit.png?size=40" width="16" height="16" /> **[gookit/goutil](https://github.com/gookit/goutil)** — Go utility library <sub>(⭐ **2.4k**)</sub>
@@ -245,7 +246,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/oxc-project.png?size=40" width="16" height="16" /> **[oxc-project/oxc](https://github.com/oxc-project/oxc)** — JavaScript parser, linter and minifier <sub>(⭐ **24k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **223.4k** downloads/week)</sub>
 
 <details>
-<summary>More Rust contributions (37)</summary>
+<summary>More Rust contributions (38)</summary>
 
 - <img src="https://github.com/Automattic.png?size=40" width="16" height="16" /> **[Automattic/harper](https://github.com/Automattic/harper)** — Grammar checker <sub>(⭐ **18.7k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **20.3k** downloads/week)</sub>
 - <img src="https://github.com/transact-rs.png?size=40" width="16" height="16" /> **[transact-rs/sqlx](https://github.com/transact-rs/sqlx)** — Async SQL toolkit <sub>(⭐ **17.9k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **6.9M** downloads/week)</sub>
@@ -269,6 +270,7 @@ I build things in Go, TypeScript, Python and Rust. I write about each fix on [Me
 - <img src="https://github.com/tafia.png?size=40" width="16" height="16" /> **[tafia/calamine](https://github.com/tafia/calamine)** — Excel and ODS reader <sub>(⭐ **2.5k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **1.3M** downloads/week)</sub>
 - <img src="https://github.com/J-F-Liu.png?size=40" width="16" height="16" /> **[J-F-Liu/lopdf](https://github.com/J-F-Liu/lopdf)** — PDF library <sub>(⭐ **2.3k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **3.1M** downloads/week)</sub>
 - <img src="https://github.com/smallvec.png?size=40" width="16" height="16" /> **[smallvec/smallvec](https://github.com/smallvec/smallvec)** — Small vectors stored inline <sub>(⭐ **1.8k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **48.9M** downloads/week)</sub>
+- <img src="https://github.com/sunng87.png?size=40" width="16" height="16" /> **[sunng87/handlebars-rust](https://github.com/sunng87/handlebars-rust)** — Rust templating with Handlebars <sub>(⭐ **1.5k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **1M** downloads/week)</sub>
 - <img src="https://github.com/hyperium.png?size=40" width="16" height="16" /> **[hyperium/http](https://github.com/hyperium/http)** — HTTP types <sub>(⭐ **1.4k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **40M** downloads/week)</sub>
 - <img src="https://github.com/tkaitchuck.png?size=40" width="16" height="16" /> **[tkaitchuck/aHash](https://github.com/tkaitchuck/aHash)** — Fast hash function <sub>(⭐ **1.4k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **22.2M** downloads/week)</sub>
 - <img src="https://github.com/paupino.png?size=40" width="16" height="16" /> **[paupino/rust-decimal](https://github.com/paupino/rust-decimal)** — Decimal number type <sub>(⭐ **1.4k** · <img src="https://cdn.simpleicons.org/rust/CE422B" height="12" alt="crates.io" /> **4.6M** downloads/week)</sub>
